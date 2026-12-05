@@ -1,0 +1,6 @@
+Two voltage sources in parallel
+V1 in 0 DC 5
+V2 in 0 DC 3
+R1 in 0 1k
+.op
+.end

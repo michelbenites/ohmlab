@@ -1,0 +1,4 @@
+analysis,point,signal,value,tol
+tran,0.5e-3,v(out),0.004995,1e-6
+tran,2e-3,v(out),4.995005,1e-5
+tran,3.5e-3,v(out),0.004995,1e-6

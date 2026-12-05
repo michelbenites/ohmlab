@@ -1,0 +1,6 @@
+analysis,point,signal,value,tol
+op,,v(out1),5,1e-9
+op,,v(out2),2,1e-9
+op,,v(out3),6,1e-9
+op,,v(out4),0.5,1e-9
+op,,i(vsense),0.001,1e-12

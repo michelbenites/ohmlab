@@ -1,0 +1,5 @@
+analysis,point,signal,value,tol
+op,,v(d),7.3,1e-6
+ac,1000,vr(d),-9.4,1e-4
+ac,1000,vm(d),9.4,1e-4
+ac,1000,vi(d),0,1e-6

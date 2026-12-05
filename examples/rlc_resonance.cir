@@ -1,0 +1,11 @@
+RLC resonance
+* formula: f0 = 1 / (2 pi sqrt(L C)) = 1 / (2 pi sqrt(10m * 100n)) = 5032.9 Hz
+* at f0 the L and C cancel, so all the source voltage is on R: vm(out) = 1, phase 0
+V1 in 0 AC 1
+L1 in a 10m
+C1 a out 100n
+R1 out 0 100
+.ac dec 100 100 100k
+.measure ac f0 when vp(out)=0
+.measure ac vpeak max vm(out)
+.end

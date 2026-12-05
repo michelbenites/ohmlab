@@ -1,0 +1,4 @@
+analysis,point,signal,value,tol
+measure,,f0,5032.92,1
+measure,,vpeak,1.0,0.001
+ac,5032.92,vm(out),1.0,0.002

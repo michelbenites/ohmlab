@@ -1,0 +1,6 @@
+Floating node
+V1 in 0 DC 5
+R1 in 0 1k
+R2 x y 1k
+.op
+.end

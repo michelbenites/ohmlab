@@ -1,0 +1,5 @@
+No ground node
+V1 a b DC 5
+R1 a b 1k
+.op
+.end

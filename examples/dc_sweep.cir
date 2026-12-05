@@ -1,0 +1,10 @@
+DC sweep of a divider
+* formula: v(out) = v1 * R2 / (R1 + R2) = 0.75 * v1
+* v(out) = 3 V when v1 = 3 / 0.75 = 4 V
+V1 in 0 DC 0
+R1 in out 1k
+R2 out 0 3k
+.dc v1 0 10 0.5
+.print dc v(out) i(v1)
+.measure dc vin3 when v(out)=3
+.end

@@ -1,0 +1,4 @@
+analysis,point,signal,value,tol
+op,,v(a),4,1e-9
+op,,v(b),3,1e-9
+op,,v(x2.mid),3,1e-9

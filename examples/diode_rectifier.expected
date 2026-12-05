@@ -1,0 +1,4 @@
+analysis,point,signal,value,tol
+measure,,peak,9.28724,0.01
+measure,,low,0,1e-6
+tran,15e-3,v(out),0,1e-6

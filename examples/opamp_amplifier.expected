@@ -1,0 +1,6 @@
+analysis,point,signal,value,tol
+op,,v(out),-4.99945,1e-4
+op,,v(inv),4.99945e-5,1e-7
+ac,100,vm(out),9.99890,1e-3
+ac,100,vp(out),180,0.1
+measure,,f3db,90919,100

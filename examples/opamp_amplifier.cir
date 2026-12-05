@@ -1,0 +1,14 @@
+Inverting op-amp amplifier
+* formula: ideal gain = -Rf / Rin = -10, with open loop gain A: gain = -10 / (1 + 11 / A)
+* dc: v(out) = 0.5 * -10 / (1 + 11 / 1e5) = -4.99945 V
+* ac: one pole op-amp, closed loop -3 dB at f = (A + 11) * (GBW / A) / 11 = 90919 Hz
+* there |gain| = 9.9989 / sqrt(2) = 7.0703
+VIN in 0 DC 0.5 AC 1
+R1 in inv 1k
+R2 inv out 10k
+U1 0 inv out amp
+.model amp opamp (gain=1e5 gbw=1meg)
+.op
+.ac dec 20 100 10meg
+.measure ac f3db when vm(out)=7.0703
+.end

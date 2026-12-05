@@ -1,0 +1,12 @@
+JFET common source amplifier
+* formula: gm = 2 * beta * (vgs - vto) = 2 * 1m * 1 = 2 mS
+* formula: gain = -gm * rd = -2m * 4.7k = -9.4 (lambda = 0, no capacitance)
+* bias: id = beta * (vgs - vto)^2 = 1 mA, so v(d) = 12 - 1m * 4.7k = 7.3 V
+V1 dd 0 DC 12
+RD dd d 4.7k
+V2 g 0 DC -1 AC 1
+J1 d g 0 jm
+.model jm njf vto=-2 beta=1m
+.op
+.ac list 1k
+.end

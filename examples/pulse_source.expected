@@ -1,0 +1,9 @@
+analysis,point,signal,value,tol
+tran,0.5e-3,v(out),0,1e-9
+tran,1.25e-3,v(out),1.25,1e-6
+tran,2.5e-3,v(out),2.5,1e-6
+tran,3.75e-3,v(out),1.25,1e-6
+tran,4.5e-3,v(out),0,1e-9
+tran,6.25e-3,v(out),1.25,1e-6
+measure,,avg_in,2.5,1e-4
+measure,,avg_out,1.25,1e-4

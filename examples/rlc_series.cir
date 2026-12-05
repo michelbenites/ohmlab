@@ -1,0 +1,11 @@
+RLC series step response
+* formula: a = R / (2 L) = 5000, w0 = 1 / sqrt(L C) = 31623, wd = sqrt(w0^2 - a^2) = 31225
+* v(out) = 1 - exp(-a t) * (cos(wd t) + a / wd * sin(wd t))
+* peak = 1 + exp(-a * pi / wd) = 1.6047 V at t = pi / wd = 100.6 us
+V1 in 0 DC 1
+R1 in a 10
+L1 a out 1m IC=0
+C1 out 0 1u IC=0
+.tran 1u 1m uic
+.measure tran peak max v(out)
+.end

@@ -1,0 +1,7 @@
+analysis,point,signal,value,tol
+ac,100,vdb(out),-0.043214,1e-4
+ac,1000,vdb(out),-3.010300,1e-4
+ac,1000,vp(out),-45.0,0.01
+ac,10000,vdb(out),-20.043217,1e-4
+ac,10000,vp(out),-84.289409,0.01
+measure,,fc,1000,1

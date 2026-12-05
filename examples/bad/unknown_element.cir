@@ -1,0 +1,7 @@
+Unknown element type
+* z is not an element type that ohmlab knows
+V1 in 0 DC 5
+R1 in g 10k
+Z1 d g 0 zmod
+.op
+.end

@@ -1,0 +1,11 @@
+Pulse source into a divider
+* formula: pulse 0 to 5 V, delay 1m, rise 0.5m, width 2m, fall 0.5m, period 5m
+* v(out) = v(in) / 2, in the middle of the rise v(in) = 2.5 V
+* average of v(in) over one period = 5 * (0.5m / 2 + 2m + 0.5m / 2) / 5m = 2.5 V
+V1 in 0 PULSE(0 5 1m 0.5m 0.5m 2m 5m)
+R1 in out 10k
+R2 out 0 10k
+.tran 50u 12m
+.measure tran avg_in avg v(in) from=1m to=6m
+.measure tran avg_out avg v(out) from=1m to=6m
+.end

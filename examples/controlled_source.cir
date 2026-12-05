@@ -1,0 +1,19 @@
+Controlled sources
+* formula: e1 (vcvs): v(out1) = 5 * v(in) = 5 V
+* g1 (vccs): 2 mA flows into out2, v(out2) = 2m * 1k = 2 V
+* vsense carries i = v(in) / 1k = 1 mA
+* f1 (cccs): 3 * 1 mA into out3, v(out3) = 3m * 2k = 6 V
+* h1 (ccvs): v(out4) = 500 * 1 mA = 0.5 V
+V1 in 0 DC 1
+VSENSE in s 0
+R1 s 0 1k
+E1 out1 0 in 0 5
+R2 out1 0 10k
+G1 0 out2 in 0 2m
+R3 out2 0 1k
+F1 0 out3 vsense 3
+R4 out3 0 2k
+H1 out4 0 vsense 500
+R5 out4 0 1k
+.op
+.end

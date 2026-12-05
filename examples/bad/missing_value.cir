@@ -1,0 +1,6 @@
+Resistor without a value
+V1 in 0 DC 5
+R1 in out
+R2 out 0 1k
+.op
+.end

@@ -1,0 +1,12 @@
+Half wave rectifier
+* formula: peak v(out) = Vp - Vd, with Vd = n Vt ln(I / Is + 1) and I = (Vp - Vd) / R
+* by hand (5 iterations): Vd = 0.7128 V, so peak = 10 - 0.7128 = 9.2872 V
+* in the negative half the diode is off and v(out) is about 0
+V1 in 0 SIN(0 10 50)
+D1 in out dmod
+R1 out 0 1k
+.model dmod d (is=1e-14 n=1)
+.tran 0.1m 40m
+.measure tran peak max v(out)
+.measure tran low min v(out)
+.end

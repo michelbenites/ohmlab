@@ -1,0 +1,7 @@
+analysis,point,signal,value,tol
+tran,50e-6,v(out),0.867863,0.005
+tran,100e-6,v(out),1.604566,0.005
+tran,200e-6,v(out),0.634638,0.005
+tran,500e-6,v(out),1.080458,0.005
+tran,1e-3,v(out),0.993589,0.005
+measure,,peak,1.604679,0.005

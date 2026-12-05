@@ -1,0 +1,9 @@
+RL circuit
+* formula: tau = L / R = 10m / 100 = 100 us
+* v(mid) = 10 * exp(-t / tau), i(l1) = 10 / 100 * (1 - exp(-t / tau))
+V1 in 0 DC 10
+R1 in mid 100
+L1 mid 0 10m IC=0
+.tran 1u 500u uic
+.print tran v(mid) i(l1)
+.end

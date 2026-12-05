@@ -1,0 +1,14 @@
+JFET with self bias
+* formula: id = beta * (vgs - vto)^2 and vgs = -id * rs (the gate is at 0 V)
+* with beta = 1m, vto = -2, rs = 1k: 1m * (2 - 1000 id)^2 = id
+* this is 1e6 id^2 - 5000 id + 4 = 0, so id = 1 mA (the other root, 4 mA, is below pinch-off)
+* v(s) = id * rs = 1 V, v(d) = 12 - id * rd = 12 - 4.7 = 7.3 V
+* v(d) - v(s) = 6.3 V is more than vgs - vto = 1 V, so the channel is in saturation
+V1 dd 0 DC 12
+RD dd d 4.7k
+RS s 0 1k
+RG g 0 1meg
+J1 d g s jm
+.model jm njf vto=-2 beta=1m
+.op
+.end

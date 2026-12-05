@@ -1,0 +1,9 @@
+RC charge
+* formula: v(out) = 5 * (1 - exp(-t / (R * C))), tau = R * C = 1 ms
+* at t = tau the voltage is 5 * (1 - exp(-1)) = 3.1606 V
+V1 in 0 DC 5
+R1 in out 1k
+C1 out 0 1u IC=0
+.tran 10u 5m uic
+.measure tran tau when v(out)=3.1606
+.end

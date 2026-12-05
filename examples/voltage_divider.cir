@@ -1,0 +1,8 @@
+Voltage divider
+* formula: v(out) = V1 * R2 / (R1 + R2) = 12 * 2k / 3k = 8 V
+* current: i(v1) = -V1 / (R1 + R2) = -4 mA (spice sign, current goes into the + pin)
+V1 in 0 DC 12
+R1 in out 1k
+R2 out 0 2k
+.op
+.end

@@ -1,0 +1,12 @@
+JFET output curve
+* formula: id = beta * vds * (2 * (vgs - vto) - vds) for vds < vgs - vto (linear)
+* formula: id = beta * (vgs - vto)^2 for vds >= vgs - vto (saturation, lambda = 0)
+* beta = 1m, vto = -2, vgs = -1, so vgs - vto = 1 V
+* vds = 0.25: id = 1m * 0.25 * (2 - 0.25) = 437.5 uA, vds = 0.5: 750 uA, above 1 V: 1 mA
+* the source v1 gives the current, so i(v1) = -id
+V1 d 0 DC 0
+V2 g 0 DC -1
+J1 d g 0 jm
+.model jm njf vto=-2 beta=1m
+.dc v1 0 3 0.25
+.end

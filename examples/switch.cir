@@ -1,0 +1,11 @@
+Voltage controlled switch
+* formula: switch on: v(out) = 5 * Rload / (Rload + Ron) = 5 * 1k / 1001 = 4.99500 V
+* switch off: v(out) = 5 * 1k / (1k + 1meg) = 4.995 mV
+* control pulse is high from 1 ms to 3 ms, threshold is 2.5 V
+VCC vcc 0 DC 5
+VCTRL ctrl 0 PULSE(0 5 1m 1u 1u 2m 4m)
+S1 vcc out ctrl 0 sw1
+RLOAD out 0 1k
+.model sw1 sw (ron=1 roff=1meg vt=2.5 vh=0.5)
+.tran 10u 4m
+.end

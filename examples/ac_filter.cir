@@ -1,0 +1,9 @@
+RC low pass filter
+* formula: fc = 1 / (2 pi R C) = 1 / (2 pi * 1k * 159.155n) = 1000 Hz
+* gain in dB = -10 log10(1 + (f / fc)^2), phase = -atan(f / fc)
+V1 in 0 AC 1
+R1 in out 1k
+C1 out 0 159.155n
+.ac dec 10 10 100k
+.measure ac fc when vdb(out)=-3.0103
+.end

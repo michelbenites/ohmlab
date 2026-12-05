@@ -1,0 +1,6 @@
+analysis,point,signal,value,tol
+dc,0.25,i(v1),-4.375e-4,1e-9
+dc,0.5,i(v1),-7.5e-4,1e-9
+dc,1,i(v1),-1e-3,1e-9
+dc,2,i(v1),-1e-3,1e-9
+dc,3,i(v1),-1e-3,1e-9

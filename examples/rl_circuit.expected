@@ -1,0 +1,7 @@
+analysis,point,signal,value,tol
+tran,50e-6,v(mid),6.06531,0.01
+tran,100e-6,v(mid),3.67879,0.01
+tran,200e-6,v(mid),1.35335,0.01
+tran,500e-6,v(mid),0.06738,0.005
+tran,100e-6,i(l1),0.063212,0.0001
+tran,500e-6,i(l1),0.099326,0.0001
